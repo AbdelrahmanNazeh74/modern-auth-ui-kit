@@ -43,3 +43,10 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Release packages
+*.zip
+
+# Local machine config
+/local.properties
+**/local.properties

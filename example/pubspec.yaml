@@ -1,0 +1,16 @@
+name: modern_auth_ui_kit_example
+description: "A standalone example app demonstrating the Modern Auth UI Kit."
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  modern_auth_ui_kit:
+    path: ..
+
+flutter:
+  uses-material-design: true

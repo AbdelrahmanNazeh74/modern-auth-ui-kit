@@ -1,11 +1,11 @@
 {
-    "name": "modern_auth_ui_kit",
-    "short_name": "modern_auth_ui_kit",
+    "name": "Modern Auth UI Kit",
+    "short_name": "Auth UI Kit",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#4F46E5",
+    "theme_color": "#4F46E5",
+    "description": "Premium Flutter Authentication UI Kit with Material 3 design.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
